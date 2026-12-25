@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.essamalkreidi2026.twa",
+    "sha256_cert_fingerprints": [
+      "CA:11:08:B3:14:76:7F:05:93:FF:79:8A:60:1A:DC:55:16:C7:58:F1:FD:52:75:4D:47:14:7B:30:9C:E3:1D:4D"
+    ]
+  }
+}]
